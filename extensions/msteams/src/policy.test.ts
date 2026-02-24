@@ -191,6 +191,7 @@ describe("msteams policy", () => {
           allowFrom: ["user"],
           senderId: "other",
           senderName: "User",
+          allowNameMatching: true,
         }),
       ).toBe(true);
     });
